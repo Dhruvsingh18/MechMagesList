@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+        <link rel = "stylesheet" type = "text/css" href = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <title>Portfolio</title>
+    </head>
+    <body>
+        <header>
+            <h1>MECHANICAL MAGES</h1> 
+            <nav>
+    
+                <ul class = "nav_links">
+                <a href="#" onclick="scrollToSection('mainScreen')">INDUSTRY</a>
+                <a href="#" onclick="scrollToSection('sectionOne')">FTC MENTORS</a>
+                <a href="#" onclick="scrollToSection('Algo')">FLL MENTORS</a>
+              
+               
+               
+                </ul>
+                <button class="hamburger">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                  </button>
+            </nav>
+            <div class="cta" onclick="scrollToSection('contact')">
+                <button>Contact</button>
+            </div>
+            
+        </header>
+
+        <section class = "mainScreen">
+
+        
+        <div class = "wrapper">
+          <div class="reveal">
+             <h2>The Mechanical Mages </h2> 
+             <h2> Mentor List</h2>
+             
+              <div class="wrapperBut" onclick="window.location.href='#'">
+                <button onclick="scrollToSection('sectionOne')">Learn More</button>
+                </div>
+            </div>
+             </div>
+        </section>
+
+        <section>
+
+            <section class = "hub">
+
+              <div class="reveal-delay">
+            
+                <h3>Learning Hub</h3> 
+             <h4>Take a Look Into Our</h4>
+
+             </div>
+
+             <div class="reveal-delay">
+
+             <div class = "card-container">
+                <div class = "cardhold">
+                    <img style = "transform:scale(1.2);"src ="mat.jpg">
+                    <div class = "card-content">
+                        <h3>
+                            Matlab RL
+                        </h3>
+                        <p1>Simple overview of reinforcement learning provided by Matlab</p1>
+
+                
+                    </div>
+                </div>
+            
+
+           
+                <div class = "cardhold">
+                    <img style = "transform:scale(1.2);"src="mit.jpg">
+                    <div class = "card-content">
+                        <h3>
+                            MIT
+                        </h3>
+                        <p1>Reinforcement learning coursework, providing sophisticated background from MIT professors.</p1>
+
+                        </div>
+                </div>
+             
+
+           
+                <div class = "cardhold">
+                    <img style = "transform:scale(1.2);" src="rein.jpg">
+                    <div class = "card-content">
+                        <h3>
+                            RL Coding
+                        </h3>
+                        <p1>Coding Playlist of Reinforcement Learning using Pythonx</p1>
+
+                        
+                    </div>
+                </div>
+
+                <div class = "cardhold">
+                    <img style = "transform:scale(1.2);"src="game.gif">
+                    <div class = "card-content">
+                        <h3>
+                            RL Game Models 
+                        </h3>
+                        <p1>Design and train reinforcement learning models to master games commonly played by humans.</p1>
+
+                        </div>
+                </div>
+
+                <div class = "cardhold">
+                    <img style = "transform:scale(1);"src="stan.jpg">
+                    <div class = "card-content">
+                        <h3>
+                            RL Stanford Book
+                        </h3>
+                        <p1>Stanfords published reinforcement learning book by Richard S. Sutton and Andrew G. Barto</p1>
+
+                    </div>
+                </div>
+
+                <div class = "cardhold">
+                    <img style = "transform:scale(1.3);"src ="brunton.jpg">
+                    <div class = "card-content">
+                        <h3>
+                            Advanced
+                        </h3>
+                        <p1>Under Steven Brunton, provides a greater dive into reinforcement learning and real applications. </p1>
+                    </div>
+                </div>
+             </div>
+
+             </div>
+
+            </section>
+  
+
+        <section style = "margin-top:50px; "id = "footer">
+
+          <footer class = "footer">
+            <div class = "footer-contain">
+              <div class = "footer-row">
+                <div class = "footer-col">
+
+                  <div class="reveal-delay">
+                  <div class = "footer-title">
+                  <h4>Site Map</h4>
+                  </div>
+                  
+                <ul>
+  <li><a onclick="scrollToSection('mainScreen', event)">Industry</a></li>
+  <li><a onclick="scrollToSection('sectionOne', event)">FTC Mentors</a></li>
+  <li><a onclick="scrollToSection('Algo', event)">FLL Mentors</a></li>
+  <li><a onclick="scrollToSection('hub', event)">Contact</a></li>
+</ul>
+
+                  </div>
+                </div>
+
+                <div class = "footer-col">
+
+                  <div class="reveal-delay">
+                  <div class = "footer-title">
+                  <h4>Company</h4>
+                  </div>
+                  
+                  <ul>
+                    <li><a onclick = "scrollToSection('mainScreen', event)">About Us</a></li>
+                    <li><a onclick = "scrollToSection('mainScreen', event)">WebSite</a></li>
+                   
+
+                  </ul>
+
+                  </div>
+                </div>
+
+                <div class = "footer-col">
+
+                  <div class="reveal-delay">
+                  <div class = "footer-title">
+                  <h4>Site Pages</h4>
+                  </div>
+                  
+                  <ul>
+                    <li><a href = "#">Home</a></li>
+                    <li><a href = "#">Members</a></li>
+                    <li><a href = "#">Outreach</a></li>
+                    <li><a href = "#">Gallery</a></li>
+                   
+
+                  </ul>
+
+                  </div>
+                </div>
+
+                <div class = "footer-col">
+                  <div class="reveal-delay">
+                  <h4>Socials</h4>
+
+                  <div class = "social-links">
+
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                  </div>
+                  </div>
+                  
+                
+                </div>
+              </div>
+            </div>
+          </footer>
+          
+        </section>
+
+
+
+
+        <script src="https://unpkg.com/scrollreveal"></script>
+
+         <script src="main.js"></script>
+    </body>
+</html>
